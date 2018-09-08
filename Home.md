@@ -1,1 +1,1 @@
-How to detangle a tangled monolith?
+A safe place to learn how to detangle a tangled monolith.
